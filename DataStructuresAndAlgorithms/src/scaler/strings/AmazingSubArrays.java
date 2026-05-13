@@ -14,14 +14,14 @@ public class AmazingSubArrays {
 	 */
 
 	public static int solve(String A) {	
-		char[] ch = A.toCharArray();
 		int count = 0;
-		for (int i = 0; i < ch.length; i++) {
-			if (ch[i] == 'a' || ch[i] == 'e' || ch[i] == 'i' || ch[i] == 'o' || ch[i] == 'u' || ch[i] == 'A'
-					|| ch[i] == 'E' || ch[i] == 'I' || ch[i] == 'O' || ch[i] == 'U') {
-				count += (ch.length - i);
+		for (int i = 0; i < A.length(); i++) {
+			char ch = A.charAt(i);
+			if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' || ch == 'A' || ch == 'E'
+					|| ch == 'I' || ch == 'O' || ch == 'U') {
+				count += A.length() - i;
 			}
 		}
-		return count;
+		return count % 10003;
 	}
 }
