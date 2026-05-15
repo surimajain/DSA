@@ -20,8 +20,7 @@ class Isalnum {
 Return 1 if all the characters of a character array are alphanumeric 
 (a-z, A-Z, and 0-9) else, return 0.*/
 public static void main(String[] args) {
-		String A = "Abc12";
+		char[] A = {'S', 'c', 'a', 'l', 'e', 'r', '#', '2', '0', '2', '0'};
 		System.out.println(isalnum(A));
 	}
-
 }
